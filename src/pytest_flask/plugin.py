@@ -164,7 +164,7 @@ def pytest_addoption(parser):
         "--no-start-live-server",
         action="store_false",
         dest="start_live_server",
-        help="don't start server automatically when live_server " "fixture is applied.",
+        help="don't start server automatically when live_server fixture is applied.",
     )
     group.addoption(
         "--live-server-wait",
